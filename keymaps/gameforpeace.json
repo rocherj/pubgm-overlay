@@ -1,0 +1,488 @@
+{
+	"switchKey": "Key_Control",
+	"vehicleSwitchKey": "Key_twosuperior",
+	"sprintKey": "Key_Shift",
+	"sprintScale": 2.0,
+	"weaponSlots": [
+		{
+			"key": "Key_Ampersand",
+			"pos": {
+				"x": 0.4351,
+				"y": 0.9016
+			}
+		},
+		{
+			"key": "Key_Eacute",
+			"pos": {
+				"x": 0.5642,
+				"y": 0.9016
+			}
+		}
+	],
+	"mouseMoveMap": {
+		"startPos": {
+			"x": 0.62,
+			"y": 0.42
+		},
+		"speedRatioX": 5.0,
+		"speedRatioY": 5.0,
+		"smallEyes": {
+			"comment": "small eyes (freelook) - Alt",
+			"type": "KMT_CLICK",
+			"key": "Key_Alt",
+			"pos": {
+				"x": 0.783,
+				"y": 0.342
+			},
+			"switchMap": false
+		}
+	},
+	"keyMapNodes": [
+		{
+			"comment": "move ZQSD",
+			"type": "KMT_STEER_WHEEL",
+			"centerPos": {
+				"x": 0.1718,
+				"y": 0.7205
+			},
+			"leftOffset": 0.06,
+			"rightOffset": 0.06,
+			"upOffset": 0.135,
+			"downOffset": 0.135,
+			"leftKey": "Key_Q",
+			"rightKey": "Key_D",
+			"upKey": "Key_Z",
+			"downKey": "Key_S"
+		},
+		{
+			"comment": "fire",
+			"type": "KMT_CLICK",
+			"key": "LeftButton",
+			"pos": {
+				"x": 0.8171,
+				"y": 0.8057
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "scope",
+			"type": "KMT_CLICK",
+			"key": "RightButton",
+			"pos": {
+				"x": 0.8179,
+				"y": 0.5877
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "jump",
+			"type": "KMT_CLICK",
+			"key": "Key_Space",
+			"pos": {
+				"x": 0.9318,
+				"y": 0.6779
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "crouch",
+			"type": "KMT_CLICK",
+			"key": "Key_C",
+			"pos": {
+				"x": 0.8381,
+				"y": 0.9238
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "prone",
+			"type": "KMT_CLICK",
+			"key": "Key_W",
+			"pos": {
+				"x": 0.9023,
+				"y": 0.9238
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "reload",
+			"type": "KMT_CLICK",
+			"key": "Key_R",
+			"pos": {
+				"x": 0.7743,
+				"y": 0.9238
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "weapon 1",
+			"type": "KMT_CLICK",
+			"key": "Key_1",
+			"pos": {
+				"x": 0.4351,
+				"y": 0.9016
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "weapon 1 (AZERTY &)",
+			"type": "KMT_CLICK",
+			"key": "Key_Ampersand",
+			"pos": {
+				"x": 0.4351,
+				"y": 0.9016
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "weapon 2",
+			"type": "KMT_CLICK",
+			"key": "Key_2",
+			"pos": {
+				"x": 0.5642,
+				"y": 0.9016
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "weapon 2 (AZERTY e-accent)",
+			"type": "KMT_CLICK",
+			"key": "Key_Eacute",
+			"pos": {
+				"x": 0.5642,
+				"y": 0.9016
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "bag",
+			"type": "KMT_CLICK",
+			"key": "Key_Tab",
+			"pos": {
+				"x": 0.0922,
+				"y": 0.8885
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "map",
+			"type": "KMT_CLICK",
+			"key": "Key_M",
+			"pos": {
+				"x": 0.94,
+				"y": 0.14
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "view FPP/TPP",
+			"type": "KMT_CLICK",
+			"key": "Key_V",
+			"pos": {
+				"x": 0.2456,
+				"y": 0.8434
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "vehicle - drive (F)",
+			"type": "KMT_CLICK",
+			"key": "Key_F",
+			"pos": {
+				"x": 0.7051,
+				"y": 0.421
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "grenade / launcher (G)",
+			"type": "KMT_CLICK",
+			"key": "Key_G",
+			"pos": {
+				"x": 0.6527,
+				"y": 0.9279
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "vehicle - enter (T)",
+			"type": "KMT_CLICK",
+			"key": "Key_T",
+			"pos": {
+				"x": 0.7076,
+				"y": 0.5369
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "ping / mark (middle click)",
+			"type": "KMT_CLICK",
+			"key": "MiddleButton",
+			"pos": {
+				"x": 0.8809,
+				"y": 0.3664
+			},
+			"switchMap": false
+		}
+	],
+	"vehicleKeyMapNodes": [
+		{
+			"comment": "vehicle - accelerate (Z)",
+			"type": "KMT_CLICK",
+			"key": "Key_Z",
+			"pos": {
+				"x": 0.1668,
+				"y": 0.526
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "vehicle - accelerate (Shift) - throttle button, top left",
+			"type": "KMT_CLICK",
+			"key": "Key_Shift",
+			"pos": {
+				"x": 0.1055,
+				"y": 0.407
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "vehicle - brake / reverse (S)",
+			"type": "KMT_CLICK",
+			"key": "Key_S",
+			"pos": {
+				"x": 0.166,
+				"y": 0.7691
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "vehicle - handbrake (Space)",
+			"type": "KMT_CLICK",
+			"key": "Key_Space",
+			"pos": {
+				"x": 0.084,
+				"y": 0.6536
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "vehicle - left (Q)",
+			"type": "KMT_CLICK",
+			"key": "Key_Q",
+			"pos": {
+				"x": 0.7059,
+				"y": 0.691
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "vehicle - right (D)",
+			"type": "KMT_CLICK",
+			"key": "Key_D",
+			"pos": {
+				"x": 0.8301,
+				"y": 0.691
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "vehicle - exit (F)",
+			"type": "KMT_CLICK",
+			"key": "Key_F",
+			"pos": {
+				"x": 0.8574,
+				"y": 0.4392
+			},
+			"switchMap": false
+		}
+	],
+	"passengerKeyMapNodes": [
+		{
+			"comment": "move ZQSD",
+			"type": "KMT_STEER_WHEEL",
+			"centerPos": {
+				"x": 0.1718,
+				"y": 0.7205
+			},
+			"leftOffset": 0.06,
+			"rightOffset": 0.06,
+			"upOffset": 0.135,
+			"downOffset": 0.135,
+			"leftKey": "Key_Q",
+			"rightKey": "Key_D",
+			"upKey": "Key_Z",
+			"downKey": "Key_S"
+		},
+		{
+			"comment": "fire",
+			"type": "KMT_CLICK",
+			"key": "LeftButton",
+			"pos": {
+				"x": 0.8171,
+				"y": 0.8057
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "scope",
+			"type": "KMT_CLICK",
+			"key": "RightButton",
+			"pos": {
+				"x": 0.8179,
+				"y": 0.5877
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "jump",
+			"type": "KMT_CLICK",
+			"key": "Key_Space",
+			"pos": {
+				"x": 0.9318,
+				"y": 0.6779
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "crouch",
+			"type": "KMT_CLICK",
+			"key": "Key_C",
+			"pos": {
+				"x": 0.8381,
+				"y": 0.9238
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "prone",
+			"type": "KMT_CLICK",
+			"key": "Key_W",
+			"pos": {
+				"x": 0.9023,
+				"y": 0.9238
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "reload",
+			"type": "KMT_CLICK",
+			"key": "Key_R",
+			"pos": {
+				"x": 0.7743,
+				"y": 0.9238
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "weapon 1",
+			"type": "KMT_CLICK",
+			"key": "Key_1",
+			"pos": {
+				"x": 0.4351,
+				"y": 0.9016
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "weapon 1 (AZERTY &)",
+			"type": "KMT_CLICK",
+			"key": "Key_Ampersand",
+			"pos": {
+				"x": 0.4351,
+				"y": 0.9016
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "weapon 2",
+			"type": "KMT_CLICK",
+			"key": "Key_2",
+			"pos": {
+				"x": 0.5642,
+				"y": 0.9016
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "weapon 2 (AZERTY e-accent)",
+			"type": "KMT_CLICK",
+			"key": "Key_Eacute",
+			"pos": {
+				"x": 0.5642,
+				"y": 0.9016
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "bag",
+			"type": "KMT_CLICK",
+			"key": "Key_Tab",
+			"pos": {
+				"x": 0.0922,
+				"y": 0.8885
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "map",
+			"type": "KMT_CLICK",
+			"key": "Key_M",
+			"pos": {
+				"x": 0.94,
+				"y": 0.14
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "view FPP/TPP",
+			"type": "KMT_CLICK",
+			"key": "Key_V",
+			"pos": {
+				"x": 0.2456,
+				"y": 0.8434
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "passenger - exit the vehicle (F)",
+			"type": "KMT_CLICK",
+			"key": "Key_F",
+			"pos": {
+				"x": 0.8574,
+				"y": 0.4392
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "grenade / launcher (G)",
+			"type": "KMT_CLICK",
+			"key": "Key_G",
+			"pos": {
+				"x": 0.6527,
+				"y": 0.9279
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "vehicle - enter (T)",
+			"type": "KMT_CLICK",
+			"key": "Key_T",
+			"pos": {
+				"x": 0.7076,
+				"y": 0.5369
+			},
+			"switchMap": false
+		},
+		{
+			"comment": "ping / mark (middle click)",
+			"type": "KMT_CLICK",
+			"key": "MiddleButton",
+			"pos": {
+				"x": 0.8809,
+				"y": 0.3664
+			},
+			"switchMap": false
+		}
+	]
+}

@@ -1,0 +1,29 @@
+pubgm-overlay
+
+This application does not contain code from QtScrcpy, scrcpy or sndcpy. It
+drives a separately built copy of a modified QtScrcpy and talks to it through
+two small files in the user cache directory.
+
+Components it is designed to work with, and their licences:
+
+  QtScrcpy
+    Copyright (c) 2019 barry-ran and contributors
+    Apache License 2.0
+    https://github.com/barry-ran/QtScrcpy
+
+  QtScrcpyCore
+    Copyright (c) 2019 barry-ran and contributors
+    Apache License 2.0
+    https://github.com/barry-ran/QtScrcpyCore
+
+  scrcpy
+    Copyright (c) 2018 rom1v
+    Apache License 2.0
+    https://github.com/Genymobile/scrcpy
+
+The patched builds used by this project keep the original licence files, the
+original copyright notices, and carry a notice in every modified file stating
+that the file was changed.
+
+The optional sndcpy helper APK is not distributed with this project; install it
+from its own repository and keep its licence.

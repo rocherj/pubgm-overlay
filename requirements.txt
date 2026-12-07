@@ -1,0 +1,6 @@
+# Desktop overlay app (Qt6 / Python 3.10+)
+PyQt6>=6.5
+
+# Global key state + key capture read straight from /dev/input (user must be in the
+# "input" group). The app still runs without it, using Qt focus based capture only.
+evdev>=1.6

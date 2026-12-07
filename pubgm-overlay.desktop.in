@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=PUBGM-Overlay
+Comment=Control window and on-screen overlay for a mirrored Android session
+Exec=@EXEC@
+Icon=pubgm-overlay
+Terminal=false
+Categories=Game;Utility;
+StartupNotify=false
