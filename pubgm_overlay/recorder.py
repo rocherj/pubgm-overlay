@@ -149,7 +149,9 @@ class Recorder:
             found = []
         if not found:
             return self._current_file
-        return max(found, key=lambda path: path.stat().st_mtime)
+        # name breaks the tie: two recordings started in the same second get the
+        # same mtime, and the file name carries the QtScrcpy timestamp
+        return max(found, key=lambda path: (path.stat().st_mtime, path.name))
 
     def status(self) -> str:
         if self._active:

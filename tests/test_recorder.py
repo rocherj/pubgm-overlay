@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 from dataclasses import dataclass
 from pathlib import Path
 from typing import List, Optional
@@ -136,6 +137,9 @@ def test_status_reports_the_newest_file(install, settings):
     newest = folder / "SERIAL_20260102_000000_000.mp4"
     oldest.write_bytes(b"")
     newest.write_bytes(b"")
+    # explicit mtimes: the file system may report the same second for both writes
+    os.utime(oldest, (1_767_225_600, 1_767_225_600))
+    os.utime(newest, (1_767_225_600 + 86_400, 1_767_225_600 + 86_400))
     recorder._current_file = None          # QtScrcpy names the file, not us
     recorder._active = True
 
